@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kronos</title>
+  <meta name="description" content="Kronos. High quality products, always.">
+  <meta name="theme-color" content="#08070a">
+  <link rel="canonical" href="https://krno.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://krno.net/">
+  <meta property="og:title" content="Kronos">
+  <meta property="og:description" content="High quality products, always.">
+  <meta property="og:image" content="https://krno.net/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>if (window.WebGL2RenderingContext) document.documentElement.className = "gl"</script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <canvas class="scene" id="scene" aria-hidden="true"></canvas>
+
+  <main>
+    <div class="lockup" role="img" aria-label="Kronos">
+      <span aria-hidden="true">KR</span>
+      <svg class="mark" viewBox="0 0 636.88 633.56" aria-hidden="true">
+        <defs>
+          <!-- the violet half's gradient as measured in KronosLogo.png: vertical, top to bottom of the mark -->
+          <linearGradient id="mk-violet" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#5f28a2"/>
+            <stop offset="1" stop-color="#8739e5"/>
+          </linearGradient>
+          <linearGradient id="mk-white" x1="0" y1="0" x2="0" y2="1">
+            <stop offset=".4" stop-color="#fff"/>
+            <stop offset="1" stop-color="#d3cce6"/>
+          </linearGradient>
+          <path id="mk-l" d="M293.96,253.13C246.08,234.77 152.83,199 161.63,132.91C169.37,74.7 226.18,39.31 263.09,0C211.91,10.45 160.96,20.34 113.39,42.65C29.89,81.82 -41.02,174.44 27.63,260.35C75.31,320 161.41,306.17 204.66,369.21C236.17,415.12 250.24,472.82 261.23,526.6C268.24,560.92 271.06,605.92 293.96,633.56Z"/>
+          <path id="mk-r" d="M342.93,253.13C390.81,234.77 484.06,199 475.26,132.91C467.52,74.7 410.71,39.31 373.8,0C424.98,10.45 475.93,20.34 523.5,42.65C607,81.82 677.91,174.44 609.26,260.35C561.58,320 475.48,306.17 432.23,369.21C400.72,415.12 386.65,472.82 375.66,526.6C368.65,560.92 365.83,605.92 342.93,633.56Z"/>
+          <!-- the glow: the two halves as light, blurred twice, so each throws its own colour -->
+          <filter id="mk-glow" filterUnits="userSpaceOnUse" x="-420" y="-420" width="1480" height="1480" color-interpolation-filters="sRGB">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="95" result="wide"/>
+            <feGaussianBlur in="SourceGraphic" stdDeviation="14" result="tight"/>
+            <feComposite in="wide" in2="tight" operator="arithmetic" k2=".6" k3=".5"/>
+          </filter>
+        </defs>
+        <g filter="url(#mk-glow)"><use href="#mk-l" fill="#8a4bff"/><use href="#mk-r" fill="#fff" fill-opacity=".62"/></g>
+        <use href="#mk-l" fill="url(#mk-violet)"/><use href="#mk-r" fill="url(#mk-white)"/>
+      </svg>
+      <span aria-hidden="true">NO</span>
+    </div>
+    <h1>High quality products, <em>always.</em></h1>
+    <button class="btn" type="button" data-href="https://discord.gg/krno">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.445.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+      Join the Discord
+    </button>
+  </main>
+</body>
+</html>
